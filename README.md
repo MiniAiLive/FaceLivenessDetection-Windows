@@ -11,6 +11,10 @@ A 100% spoofing-prevention rate for both 3D printed and resin facial masks, conf
 >
 > SDK is fully on-premise, processing all happens on hosting server and no data leaves server.
 
+**Download Latest Face Liveness Detection Windows Server**
+
+[Latest SDK](https://drive.google.com/drive/folders/1l7pzGfk9EMSbPvC3hFeGHxvmDOWhHFkR?usp=drive_link)
+
 ## Table of Contents
 
 - [Installation Guide](#installation-guide)
